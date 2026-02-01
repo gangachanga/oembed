@@ -9,7 +9,7 @@ These files represent the current oEmbed spec as seen at
 
 ## Installation
 
-    ./install.php https://github.com/iamcal/oembed
+    ./install.sh
 
 
 ## Publishing to NPM

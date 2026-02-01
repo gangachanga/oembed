@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# neuron-base puts it in the wrong place, because the repo-name does not inclkude ".com"
+# neuron-base puts it in the wrong place, because the repo-name does not include ".com"
 mv /var/www/html/oembed /var/www/html/oembed.com
 
 ln -s /var/www/html/oembed.com/site.conf /etc/apache2/sites-available/oembed.com.conf
